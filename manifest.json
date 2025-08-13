@@ -1,8 +1,8 @@
 {
     "name": "Özak TV Üretimi Barkod Takibi",
     "short_name": "TV Üretim Takip",
-    "start_url": "/Ozak_TV_Barkod_Site/",
-    "scope": "/Ozak_TV_Barkod_Site/",
+    "start_url": "/TV_V2/",
+    "scope": "/TV_V2/",
 
     "display": "standalone",
     "background_color": "#0175C2",
